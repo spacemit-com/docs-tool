@@ -4,10 +4,6 @@ sidebar_position: 8
 
 # SpacemiT AI Assistant
 
-> Note: This feature is under development.
->
-> Important: Install the driver before using the AI Assistant. Otherwise, errors may occur.
-
 ## Overview
 
 The **SpacemiT AI Assistant** is a conversational AI development assistant integrated into SpacemiT Studio. Built on SpacemiT documentation and a preset skill library, it supports code assistance, troubleshooting, and edge AI application development.
