@@ -4,9 +4,6 @@ sidebar_position: 8
 
 # SpacemiT AI 助手
 
-> 注：持续开发中...
-
-
 ## 概述
 
 **SpacemiT AI 助手**是集成于 SpacemiT Studio 中的对话式 AI 开发助手，基于进迭时空文档与预置技能库，支持代码辅助、问题排查与端侧 AI 应用开发。
